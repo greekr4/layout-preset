@@ -1,0 +1,14 @@
+.build/
+.DS_Store
+.DS_Store/
+DerivedData/
+*.swiftpm/
+Package.resolved
+build/
+dist/
+layout-preset.app/
+*.xccheckout
+*.hmap
+*.ipa
+*.dSYM
+*.dylib
