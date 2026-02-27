@@ -1,9 +1,9 @@
 "app_title" = "Layout Preset";
-"app_subtitle" = "열린 창을 하나의 레이아웃으로 저장/복원합니다.";
+"app_subtitle" = "열린 창을 레이아웃으로 저장/복원합니다.";
 "help_light_mode" = "라이트 모드로 전환";
 "help_dark_mode" = "다크 모드로 전환";
 "save_title" = "저장";
-"save_description" = "열린 창 전체를 하나의 레이아웃으로 저장합니다.";
+"save_description" = "열린 창 전체를 레이아웃으로 저장합니다.";
 "layout_name_default" = "작업 배치";
 "lang_to_korean" = "한국어";
 "lang_to_english" = "English";
